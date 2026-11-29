@@ -1,0 +1,233 @@
+<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow"><title>Reactor_GPU_jobspec</title><meta property="og:title" content="Reactor_GPU_jobspec"><meta property="og:site_name" content="Reactor_GPU_jobspec"><meta property="og:description" content="Member of Technical Staff, GPU and Distributed Systems"><meta property="og:type" content="article"><meta property="og:image" content="https://builderownership.com/Reactor_GPU_jobspec/card.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="627"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Reactor_GPU_jobspec"><meta name="twitter:image" content="https://builderownership.com/Reactor_GPU_jobspec/card.png"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&amp;family=IBM+Plex+Sans:wght@400;500;600&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap"><style>
+/* Layout: a navy bar, then one wide paper sheet; generous air, one idea per block, two printed pages at most. */
+:root {
+  --desk: #e8e6e1; --paper: #ffffff; --ink: #1d2533; --muted: #5d6675; --navy: #14213d; --gold: #c9a227;
+  --tint: #f6f3ea; --rule: #e3e1db; --onnavy: #ffffff; --onnavy-dim: #c3cad8;
+  --serif: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --sans: "IBM Plex Sans", "Segoe UI", Arial, sans-serif;
+  --mono: "IBM Plex Mono", Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --desk: #0f1420; --paper: #171e2c; --ink: #e4e7ee; --muted: #9aa3b4; --navy: #0b1324; --gold: #d8b543;
+  --tint: #212a3b; --rule: #2c3547; --onnavy: #ffffff; --onnavy-dim: #aeb7c8; color-scheme: dark; } }
+:root[data-theme="dark"] {
+  --desk: #0f1420; --paper: #171e2c; --ink: #e4e7ee; --muted: #9aa3b4; --navy: #0b1324; --gold: #d8b543;
+  --tint: #212a3b; --rule: #2c3547; --onnavy: #ffffff; --onnavy-dim: #aeb7c8; color-scheme: dark; }
+
+body { background: var(--desk); color: var(--ink); font-family: var(--sans); }
+.bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--navy); color: var(--onnavy);
+  padding-block: 10px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 10; background: var(--navy); }
+.bar .name { font: 600 11px/1.2 var(--sans); letter-spacing: 2px; text-transform: uppercase; margin-right: auto; min-width: 0; }
+.bar .dlpdf { font: 600 13px/1 var(--sans); background: var(--gold); color: #14213d; padding: 9px 14px; border: 0; border-radius: 4px; cursor: pointer; }
+.say { flex-basis: 100%; font-size: 12px; color: var(--onnavy-dim); }
+.say:empty { display: none; }
+.bar .dlpdf:focus-visible { outline: 2px solid var(--onnavy); outline-offset: 2px; }
+.wrap { padding-block: 28px 56px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.sheet { background: var(--paper); max-width: 8.5in; margin: 0 auto; padding: 0.75in 0.8in; box-shadow: 0 2px 18px rgba(20,33,61,.10);
+  font-size: 11.5pt; line-height: 1.75; overflow-wrap: anywhere; }
+@media (max-width: 640px) { .sheet { padding: 28px 20px; } }
+
+.hero { background: var(--navy); color: var(--onnavy); border-radius: 6px; padding: 30px 34px 28px; }
+.hero .top { display: flex; flex-wrap: wrap; gap: 6px 16px; justify-content: space-between; font: 600 9pt/1.3 var(--sans); letter-spacing: 3px; }
+.hero .top span:last-child { color: var(--gold); font-weight: 500; }
+.hero h1 { font: 400 26pt/1.15 var(--serif); margin: 14px 0 0; text-wrap: balance; }
+
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 22px; margin: 30px 0 10px; }
+.facts div { border-top: 2px solid var(--gold); padding-top: 8px; font-size: 9.5pt; color: var(--muted); line-height: 1.4; min-width: 0; }
+.facts b { display: block; font: 400 18pt/1.2 var(--serif); color: var(--ink); margin-bottom: 2px; }
+
+.objective { font: 400 16.5pt/1.55 var(--serif); color: var(--ink); margin: 30px 0 0; padding-bottom: 26px; border-bottom: 1px solid var(--rule); text-wrap: pretty; }
+
+section { margin-top: 46px; }
+h2 { font: 600 16pt/1.3 var(--serif); color: var(--ink); margin: 0 0 14px; padding-top: 14px; border-top: 3px solid var(--gold); max-width: 68ch; text-wrap: balance; }
+h2::first-letter { text-transform: uppercase; }
+p { margin: 0 0 16px; max-width: 64ch; }
+
+.compare { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 18px 0 14px; }
+.compare > div { border: 1px solid var(--rule); border-radius: 6px; padding: 16px 18px; min-width: 0; }
+.compare .is { background: var(--tint); border-color: transparent; }
+.compare h3 { font: 600 11pt/1.3 var(--sans); margin: 0 0 10px; }
+.compare ol { margin: 0; padding-left: 20px; font-size: 10.5pt; line-height: 1.6; }
+.compare li + li { margin-top: 8px; }
+.compare li { margin: 3px 0; }
+@media (max-width: 560px) { .compare { grid-template-columns: 1fr; } }
+.ms { font-family: var(--mono); font-size: 9.5pt; }
+
+ul.list { list-style: none; padding: 0; margin: 6px 0 14px; display: grid; gap: 14px; }
+ul.list li { padding-left: 22px; position: relative; max-width: 64ch; }
+ul.list li::before { content: ""; width: 7px; height: 7px; background: var(--gold); position: absolute; left: 0; top: .62em; }
+ul.list b { font-weight: 600; display: block; color: var(--ink); }
+
+.reads { display: grid; gap: 10px; margin-top: 16px; font-size: 10.5pt; }
+.reads a { color: var(--ink); text-decoration-color: var(--gold); text-underline-offset: 3px; }
+.reads span { color: var(--muted); }
+
+dl.setup { display: grid; grid-template-columns: max-content 1fr; gap: 0 24px; margin: 4px 0 0; }
+dl.setup dt, dl.setup dd { padding: 10px 0; border-bottom: 1px solid var(--rule); }
+dl.setup dt { font-weight: 600; font-size: 10.5pt; color: var(--muted); }
+dl.setup dd { margin: 0; min-width: 0; }
+@media (max-width: 520px) { dl.setup { grid-template-columns: 1fr; gap: 2px; } dl.setup dd { margin-bottom: 10px; } }
+
+.people { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.people > div { min-width: 0; }
+.people h3 { font: 400 13pt/1.3 var(--serif); margin: 0 0 4px; }
+.people h3 small { display: block; font: 500 9pt/1.4 var(--sans); color: var(--muted); letter-spacing: .5px; }
+@media (max-width: 560px) { .people { grid-template-columns: 1fr; } }
+
+.min { background: var(--tint); border-radius: 6px; padding: 20px 24px; }
+.cta { background: var(--navy); color: var(--onnavy); border-radius: 6px; padding: 18px 24px; font: 400 13.5pt/1.5 var(--serif); margin-top: 34px; }
+.foot { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: space-between; color: var(--muted); font-size: 7.5pt; letter-spacing: 1px; border-top: 1px solid var(--rule); padding-top: 10px; margin-top: 22px; }
+
+.compare, .min, .cta, .people > div, .facts, ul.list li { break-inside: avoid; }
+h2 { break-after: avoid; }
+@media print { @page { size: Letter; margin: 0.45in 0.55in; } .bar, body::before { display: none; } body { background: #fff; } .wrap { padding: 0; } }
+/* the PDF look: the server print puts .pdf on body, the in-page PDF maker wraps a copy of the sheet in .pdf; always light */
+.pdf { --desk: #fff; --paper: #fff; --ink: #1d2533; --muted: #5d6675; --navy: #14213d; --gold: #c9a227; --tint: #f6f3ea; --rule: #e3e1db; --onnavy: #fff; --onnavy-dim: #c3cad8; color-scheme: light; background: #fff; color: var(--ink); }
+.pdf .wrap { padding: 0; }
+.pdf .sheet, .sheet.pdf { max-width: none; padding: 0; box-shadow: none; font-size: 10pt; line-height: 1.6; background: #fff; }
+.pdf section { margin-top: 20px; } .pdf .objective { font-size: 13.5pt; margin-top: 18px; padding-bottom: 16px; }
+.pdf .hero { padding: 22px 28px 20px; } .pdf .hero .top { font-size: 8.5pt; } .pdf .hero h1 { font-size: 23pt; margin-top: 9px; }
+.pdf .facts { margin: 18px 0 6px; gap: 16px; } .pdf .facts div { font-size: 9pt; } .pdf .facts b { font-size: 15pt; }
+.pdf h2 { font-size: 13pt; margin-bottom: 10px; padding-top: 10px; } .pdf p { margin-bottom: 10px; } .pdf ul.list { gap: 8px; } .pdf dl.setup { gap: 0 18px; grid-template-columns: max-content 1fr; } .pdf dl.setup dt, .pdf dl.setup dd { padding: 6px 0; } .pdf dl.setup dt { font-size: 9.5pt; }
+.pdf .compare { margin: 12px 0 10px; gap: 14px; } .pdf .compare > div { padding: 12px 16px; } .pdf .compare h3 { font-size: 10pt; } .pdf .compare ol { font-size: 9.5pt; line-height: 1.5; } .pdf .compare li + li { margin-top: 5px; } .pdf .ms { font-size: 9pt; }
+.pdf .reads { margin-top: 10px; gap: 5px; font-size: 9.3pt; } .pdf .min { padding: 14px 18px; } .pdf .cta { margin-top: 22px; padding: 14px 20px; font-size: 12.5pt; }
+.pdf .people h3 { font-size: 12pt; } .pdf .people h3 small { font-size: 8.8pt; } .pdf .people p { margin-bottom: 0; } .pdf .foot { margin-top: 11px; font-size: 7pt; }
+.pdf .compare { grid-template-columns: 1fr 1fr; } .pdf .people { grid-template-columns: 1fr 1fr; }
+.pdf .hero, .pdf .cta, .pdf .min, .pdf .compare .is { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+.offstage { position: fixed; left: -12000px; top: 0; width: 7.4in; }
+.sheet.editing { outline: 2px dashed var(--gold); outline-offset: 4px; }
+.bar button.ghost { font: 600 13px/1 var(--sans); border: 1px solid var(--gold); background: transparent; color: var(--onnavy); padding: 9px 14px; border-radius: 4px; cursor: pointer; }
+.bar button:disabled { opacity: .45; cursor: default; }
+.bar button:focus-visible { outline: 2px solid var(--onnavy); outline-offset: 2px; }
+.bend h2 { border-top-color: var(--navy); }
+.bend .min { border-left: 5px solid var(--gold); }
+.reason { min-height: 3.2em; }
+.reason:empty::after { content: attr(data-ph); color: var(--muted); font-style: italic; }
+.sheet.editing .reason { outline: 1px dashed var(--gold); outline-offset: 6px; }
+.pdf .reason:empty { display: none; }
+.pdf section.fit:not(:has(.reason:not(:empty))) { display: none; }
+@media print { .reason:empty { display: none; } section.fit:not(:has(.reason:not(:empty))) { display: none; } }
+
+.reads { display: flex; flex-wrap: wrap; gap: 6px 22px; }
+/* the 2 minute copy prints on two pages (her order 2026-11-29) */
+.pdf .sheet, .sheet.pdf { font-size: 9.3pt; line-height: 1.46; } .pdf section { margin-top: 12px; } .pdf .hero h1 { font-size: 20pt; } .pdf .facts b { font-size: 14pt; } .pdf dl.setup dt, .pdf dl.setup dd { padding: 4px 0; } .pdf h2 { margin-bottom: 7px; padding-top: 8px; } .pdf .compare { margin: 8px 0; } .pdf .compare > div { padding: 9px 14px; } .pdf .hero { padding: 16px 24px 15px; } .pdf .facts { margin: 14px 0 2px; } .pdf .min { padding: 10px 16px; } .pdf ul.list { gap: 5px; } .pdf ul.list b { display: inline; } .pdf .cta { margin-top: 12px; padding: 10px 18px; font-size: 11pt; } .pdf .people p { margin-bottom: 0; } @media print { @page { margin: 0.38in 0.55in; } } .pdf p { margin-bottom: 8px; } .pdf p, .pdf ul.list li, .pdf h2 { max-width: none; } .pdf .facts { grid-template-columns: repeat(4, 1fr); }
+.pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0 34px; align-items: start; } @media (max-width: 640px) { .pair { grid-template-columns: 1fr; } } .pdf .pair { grid-template-columns: 1fr 1fr; break-inside: avoid; } .pdf .foot { margin-top: 8px; } .pdf .reason { min-height: 0; }
+
+.bar,.tools,[hidden]{display:none!important}</style></head><body><main class="sheet" id="sheet"><div class="hero">
+  <div class="top"><span>JOB SPEC</span><span>REACTOR &nbsp;|&nbsp; SAN FRANCISCO</span></div>
+  <h1>Member of Technical Staff, GPU and Distributed Systems</h1>
+</div>
+
+<div class="facts">
+  <div><b>$74M raised</b>Lightspeed led, NVIDIA joined</div>
+  <div><b>&lt;50 ms</b>per frame, on a live session</div>
+  <div><b>AWS</b>preferred cloud, Trainium included</div>
+  <div><b>Flat team</b>reports to the CTO</div>
+</div>
+
+<section>
+  <h2>What they are building</h2>
+  <p>Reactor builds the platform that turns real-time world models and video models into live products. It does not train models. It runs them: its own inference engine, GPU cloud and streaming layer, behind one SDK and API. A team plugs in a trained model and gets a live product.</p>
+</section>
+
+<section>
+  <h2>The market they are creating</h2>
+  <p>Labs can now train models that generate an interactive world frame by frame: Google DeepMind's Genie, NVIDIA's Cosmos, World Labs. Serving one live to thousands of users at once is the open problem. Reactor is building the market for that layer: where a world model, a video model or a robotics model becomes a product people use in real time.</p>
+</section>
+
+<section class="bend">
+  <h2>What the founders cannot bend on</h2>
+  <div class="min">
+    <ul class="list">
+      <li>3+ years building distributed systems, cloud platforms or systems software in production; strong in Linux, networking and storage.</li>
+      <li>Models served on GPUs in production: inference serving, model loading, GPU memory or multi-GPU execution. Inference, not training alone.</li>
+      <li>GPU workloads run on Kubernetes, or on H100 and B200 class GPUs.</li>
+      <li>Strong Go, Rust, C++ or Python.</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>How it is built and run</h2>
+  <div class="compare">
+    <div>
+      <h3>A typical model call</h3>
+      <ol>
+        <li>A prompt comes in.</li>
+        <li>The model answers.</li>
+        <li>The GPU is free for the next request.</li>
+      </ol>
+    </div>
+    <div class="is">
+      <h3>A Reactor session</h3>
+      <ol>
+        <li>A user connects. The model loads and stays on the GPU, holding that user's state.</li>
+        <li>Input never stops: a keystroke, a camera move, a robot command.</li>
+        <li>Each input becomes the next frame. Nothing can be generated ahead.</li>
+        <li>For minutes, for every user, at once.</li>
+      </ol>
+    </div>
+  </div>
+  <dl class="setup">
+    <dt>Engines</dt><dd>vLLM, SGLang, TensorRT-LLM, Triton and Ray, at the level of their internals</dd>
+    <dt>Running on it</dt><dd>Teams at NVIDIA, Alibaba, ByteDance, MiniMax, LTX and Overworld</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>The founders, the raise and the backers</h2>
+  <div class="people">
+    <div>
+      <h3>Alberto Taiuti<small>Co-founder and CEO</small></h3>
+      <p>Co-founded Luma AI as CTO and built its serving infrastructure for 3D and video generation. Earlier, a technical lead on Apple Vision Pro.</p>
+    </div>
+    <div>
+      <h3>Bryce Schmidtchen<small>Co-founder and CTO</small></h3>
+      <p>Technical lead on Apple Vision Pro. Years in kernel optimization and computer vision for AR and VR.</p>
+    </div>
+  </div>
+  <p style="margin-top:16px">Out of stealth in May 2026. Also in the round: Sapphire Ventures, WndrCo, Amplify Partners and Sky9 Capital. A small, senior team from Apple, Netflix, Meta, Google, Adobe, Replicate and Microsoft.</p>
+  <div class="reads">
+    <div><a href="https://lsvp.com/stories/the-developer-platform-for-world-models" target="_blank" rel="noopener">Lightspeed, on why they led</a></div>
+    <div><a href="https://press.aboutamazon.com/aws/2026/5/reactor-emerges-from-stealth" target="_blank" rel="noopener">Amazon, on the launch</a></div>
+    <div><a href="https://valueaddvc.com/pulse/nvidia-reactor-74m-world-models-infra-2026" target="_blank" rel="noopener">NVIDIA joins the round</a></div>
+    <div><a href="https://reactor.inc" target="_blank" rel="noopener">reactor.inc</a></div>
+  </div>
+</section>
+
+<section>
+  <h2>Ownership</h2>
+  <p>DevOps engineers already run the machines. This seat is the layer above, owned end to end, from design into production.</p>
+  <ul class="list">
+    <li><b>Cold starts, from minutes to seconds:</b> parallel weight loading, streaming, GPU snapshot and restore.</li>
+    <li><b>Multi-GPU execution:</b> sharded loading and coordinated execution across GPUs and machines, with the model engineers on parallelism.</li>
+    <li><b>Placement:</b> Kubernetes controllers and scheduling by GPU memory, topology and latency.</li>
+    <li><b>Moving weights fast:</b> caching, prefetching and replication across clusters, regions and clouds; GPU to GPU on NCCL, NVLink and RDMA.</li>
+    <li><b>Holding under load:</b> serving that survives demand spikes and worker failures.</li>
+    <li><b>The numbers:</b> benchmarks and traces for startup time, tail latency, throughput and GPU use. Built by the seat.</li>
+  </ul>
+  <p style="color:var(--muted);font-size:10pt">Not in the seat: model training, fine-tuning, data pipelines, agent platforms.</p>
+</section>
+
+<div class="pair">
+<section>
+  <h2>Comp</h2>
+  <dl class="setup">
+    <dt>Base</dt><dd>Up to $300K. Staff and principal offers have gone above.</dd>
+    <dt>Equity</dt><dd>Around $1.2M over four years at staff level</dd>
+  </dl>
+</section>
+
+<section>
+  <h2>Location, relocation and visa</h2>
+  <dl class="setup">
+    <dt>Location</dt><dd>On site most days</dd>
+    <dt>Relocation</dt><dd>Supported</dd>
+    <dt>Visa</dt><dd>Supported: sponsorship, H-1B and transfers</dd>
+  </dl>
+</section>
+</div>
+
+<div class="cta">If this looks like a fit, let's talk further. I'll walk you through the founders, team and the process.</div></main></body></html>
